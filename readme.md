@@ -22,6 +22,7 @@ Nearly all of these are free or have a free plan that is enough for a student. A
 - [Microsoft OneNote](https://www.onenote.com) - Free-form notebooks, good with a pen.
 - [Goodnotes](https://www.goodnotes.com) - Handwritten notes on a tablet, searchable.
 - [Notability](https://notability.com) - Handwritten notes that play back the lecture recording in step.
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 
 ## Remembering
 
